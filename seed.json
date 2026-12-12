@@ -1,0 +1,230 @@
+{
+  "generated_for": "ClawHunt 2722 / 会员空间平台 Podcast RSS",
+  "note": "全部为虚构数据；enclosure 为假 URL，但 scheme/host/path 与 MIME/length 格式合法可解析。",
+  "feeds": [
+    {
+      "lang": "zh",
+      "channel": {
+        "title": "会员空间 · 中文声场 & 权益观察",
+        "link": "https://podcast.example.com/zh",
+        "description": "聊会员空间的产品、权益与运营。每期 30-45 分钟，双周更。",
+        "language": "zh-cn",
+        "copyright": "(c) 2026 会员空间平台（虚构）",
+        "author": "会员空间内容组",
+        "explicit": "no",
+        "category": "Business",
+        "subcategory": "Management",
+        "lastBuildDate": "Sat, 12 Dec 2026 03:00:00 +0800",
+        "image": {
+          "url": "https://cdn.example.com/covers/zh-3000x3000.jpg",
+          "title": "会员空间 · 中文声场",
+          "link": "https://podcast.example.com/zh"
+        }
+      },
+      "items": [
+        {
+          "title": "EP01 会员空间的 2026：从「流量场」到「关系场」",
+          "link": "https://podcast.example.com/zh/ep01",
+          "guid": "urn:uuid:3f2a7c1e-9b4d-4a86-8e21-0c5d7b9a1e01",
+          "pubDate": "Fri, 11 Dec 2026 08:00:00 +0800",
+          "description": "本期拆解 2026 年会员空间的三条主线：场地供给、关系资产、复购结构。",
+          "duration": "00:42:10",
+          "explicit": "no",
+          "author": "会员空间内容组",
+          "enclosure": {
+            "url": "https://cdn.example.com/audio/zh/ep01.mp3",
+            "type": "audio/mpeg",
+            "length": "41234567"
+          }
+        },
+        {
+          "title": "EP02 会员权益设计的三个坑",
+          "link": "https://podcast.example.com/zh/ep02",
+          "guid": "urn:uuid:3f2a7c1e-9b4d-4a86-8e21-0c5d7b9a1e02",
+          "pubDate": "Fri, 04 Dec 2026 08:00:00 +0800",
+          "description": "权益堆叠不等于价值感。我们复盘了 17 个会员项目里最常见的三种反模式。",
+          "duration": "00:35:48",
+          "explicit": "no",
+          "author": "会员空间内容组",
+          "enclosure": {
+            "url": "https://cdn.example.com/audio/zh/ep02.mp3",
+            "type": "audio/mpeg",
+            "length": "36120448"
+          }
+        },
+        {
+          "title": "Q&A：<会员权益> 的「&」到底该怎么念",
+          "link": "https://podcast.example.com/zh/ep03",
+          "guid": "urn:uuid:3f2a7c1e-9b4d-4a86-8e21-0c5d7b9a1e03",
+          "pubDate": "Fri, 27 Nov 2026 08:00:00 +0800",
+          "description": "听众提问合集：A & B 双权益怎么组合？<分级> 会不会伤害老会员？5 > 3 的错觉从哪里来？",
+          "duration": "00:28:05",
+          "explicit": "no",
+          "author": "会员空间内容组",
+          "enclosure": {
+            "url": "https://cdn.example.com/audio/zh/ep03.mp3",
+            "type": "audio/mpeg",
+            "length": "28492011"
+          }
+        },
+        {
+          "title": "EP04 空间运营：坪效之外的第二本账",
+          "link": "https://podcast.example.com/zh/ep04",
+          "guid": "urn:uuid:3f2a7c1e-9b4d-4a86-8e21-0c5d7b9a1e04",
+          "pubDate": "Fri, 20 Nov 2026 08:00:00 +0800",
+          "description": "把「关系存续时长」写进空间运营的损益表，会发生什么。",
+          "duration": "00:39:30",
+          "explicit": "no",
+          "author": "会员空间内容组",
+          "enclosure": {
+            "url": "https://cdn.example.com/audio/zh/ep04.mp3",
+            "type": "audio/mpeg",
+            "length": "39877002"
+          }
+        },
+        {
+          "title": "EP05 会员增长的下半场：留存 vs 拉新",
+          "link": "https://podcast.example.com/zh/ep05",
+          "guid": "urn:uuid:3f2a7c1e-9b4d-4a86-8e21-0c5d7b9a1e05",
+          "pubDate": "Fri, 13 Nov 2026 08:00:00 +0800",
+          "description": "增长团队的预算该往哪边倾斜？我们用两个真实（已脱敏）的月度曲线聊。",
+          "duration": "00:46:12",
+          "explicit": "no",
+          "author": "会员空间内容组",
+          "enclosure": {
+            "url": "https://cdn.example.com/audio/zh/ep05.mp3",
+            "type": "audio/mpeg",
+            "length": "45120003"
+          }
+        },
+        {
+          "title": "EP06 线下活动的 12 个细节",
+          "link": "https://podcast.example.com/zh/ep06",
+          "guid": "urn:uuid:3f2a7c1e-9b4d-4a86-8e21-0c5d7b9a1e06",
+          "pubDate": "Fri, 06 Nov 2026 08:00:00 +0800",
+          "description": "签到动线、座位密度、散场节奏——把会员活动做出「归属感」的执行清单。",
+          "duration": "00:31:20",
+          "explicit": "no",
+          "author": "会员空间内容组",
+          "enclosure": {
+            "url": "https://cdn.example.com/audio/zh/ep06.mp3",
+            "type": "audio/mpeg",
+            "length": "31200045"
+          }
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "channel": {
+        "title": "Membership Spaces · English Feed",
+        "link": "https://podcast.example.com/en",
+        "description": "A biweekly show on membership spaces, perks and operations.",
+        "language": "en-us",
+        "copyright": "(c) 2026 Membership Spaces Platform (fictional)",
+        "author": "Membership Spaces Content Team",
+        "explicit": "no",
+        "category": "Business",
+        "subcategory": "Management",
+        "lastBuildDate": "Sat, 12 Dec 2026 02:00:00 +0000",
+        "image": {
+          "url": "https://cdn.example.com/covers/en-3000x3000.jpg",
+          "title": "Membership Spaces · English Feed",
+          "link": "https://podcast.example.com/en"
+        }
+      },
+      "items": [
+        {
+          "title": "EP01 Membership Spaces in 2026: From Traffic to Relationships",
+          "link": "https://podcast.example.com/en/ep01",
+          "guid": "urn:uuid:7b41d0a2-5c7e-4f13-9a6d-2e8f1c3b7a01",
+          "pubDate": "Thu, 10 Dec 2026 09:30:00 +0000",
+          "description": "Three threads define 2026: space supply, relationship assets, and repurchase structure.",
+          "duration": "00:40:05",
+          "explicit": "no",
+          "author": "Membership Spaces Content Team",
+          "enclosure": {
+            "url": "https://cdn.example.com/audio/en/ep01.mp3",
+            "type": "audio/mpeg",
+            "length": "40112009"
+          }
+        },
+        {
+          "title": "EP02 Three Traps in Designing Member Benefits",
+          "link": "https://podcast.example.com/en/ep02",
+          "guid": "urn:uuid:7b41d0a2-5c7e-4f13-9a6d-2e8f1c3b7a02",
+          "pubDate": "Thu, 03 Dec 2026 09:30:00 +0000",
+          "description": "Stacking perks is not the same as perceived value. We review the three most common anti-patterns.",
+          "duration": "00:33:27",
+          "explicit": "no",
+          "author": "Membership Spaces Content Team",
+          "enclosure": {
+            "url": "https://cdn.example.com/audio/en/ep02.mp3",
+            "type": "audio/mpeg",
+            "length": "33270041"
+          }
+        },
+        {
+          "title": "EP03 Space Ops: The Second Ledger Beyond Revenue per Sqm",
+          "link": "https://podcast.example.com/en/ep03",
+          "guid": "urn:uuid:7b41d0a2-5c7e-4f13-9a6d-2e8f1c3b7a03",
+          "pubDate": "Thu, 26 Nov 2026 09:30:00 +0000",
+          "description": "What happens when relationship lifetime enters the P&L of a physical space.",
+          "duration": "00:37:58",
+          "explicit": "no",
+          "author": "Membership Spaces Content Team",
+          "enclosure": {
+            "url": "https://cdn.example.com/audio/en/ep03.mp3",
+            "type": "audio/mpeg",
+            "length": "37988012"
+          }
+        },
+        {
+          "title": "EP04 Growth, Second Half: Retention vs Acquisition",
+          "link": "https://podcast.example.com/en/ep04",
+          "guid": "urn:uuid:7b41d0a2-5c7e-4f13-9a6d-2e8f1c3b7a04",
+          "pubDate": "Thu, 19 Nov 2026 09:30:00 +0000",
+          "description": "Where should the growth budget go? Two anonymised monthly curves tell the story.",
+          "duration": "00:44:33",
+          "explicit": "no",
+          "author": "Membership Spaces Content Team",
+          "enclosure": {
+            "url": "https://cdn.example.com/audio/en/ep04.mp3",
+            "type": "audio/mpeg",
+            "length": "44333007"
+          }
+        },
+        {
+          "title": "EP05 Offline Events: Twelve Details That Matter",
+          "link": "https://podcast.example.com/en/ep05",
+          "guid": "urn:uuid:7b41d0a2-5c7e-4f13-9a6d-2e8f1c3b7a05",
+          "pubDate": "Thu, 12 Nov 2026 09:30:00 +0000",
+          "description": "Check-in flow, seat density, exit rhythm: an execution checklist for belonging.",
+          "duration": "00:29:47",
+          "explicit": "no",
+          "author": "Membership Spaces Content Team",
+          "enclosure": {
+            "url": "https://cdn.example.com/audio/en/ep05.mp3",
+            "type": "audio/mpeg",
+            "length": "29747019"
+          }
+        },
+        {
+          "title": "EP06 Listener Mailbag: Perks, Pricing, and Public Space",
+          "link": "https://podcast.example.com/en/ep06",
+          "guid": "urn:uuid:7b41d0a2-5c7e-4f13-9a6d-2e8f1c3b7a06",
+          "pubDate": "Thu, 05 Nov 2026 09:30:00 +0000",
+          "description": "Answers to the five questions we got most often this season.",
+          "duration": "00:26:11",
+          "explicit": "no",
+          "author": "Membership Spaces Content Team",
+          "enclosure": {
+            "url": "https://cdn.example.com/audio/en/ep06.mp3",
+            "type": "audio/mpeg",
+            "length": "26119003"
+          }
+        }
+      ]
+    }
+  ]
+}

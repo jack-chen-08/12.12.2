@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Membership Spaces · English Feed</title>
+    <link>https://podcast.example.com/en</link>
+    <description>A biweekly show on membership spaces, perks and operations.</description>
+    <language>en-us</language>
+    <copyright>(c) 2026 Membership Spaces Platform (fictional)</copyright>
+    <lastBuildDate>Sat, 12 Dec 2026 02:00:00 +0000</lastBuildDate>
+    <generator>2722-podcast-rss/1.0 (FastAPI)</generator>
+    <itunes:author>Membership Spaces Content Team</itunes:author>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:category text="Business">
+      <itunes:category text="Management" />
+    </itunes:category>
+    <itunes:image href="https://cdn.example.com/covers/en-3000x3000.jpg" title="Membership Spaces · English Feed" link="https://podcast.example.com/en" />
+    <item>
+      <title>EP01 Membership Spaces in 2026: From Traffic to Relationships</title>
+      <link>https://podcast.example.com/en/ep01</link>
+      <guid isPermaLink="false">urn:uuid:7b41d0a2-5c7e-4f13-9a6d-2e8f1c3b7a01</guid>
+      <pubDate>Thu, 10 Dec 2026 09:30:00 +0000</pubDate>
+      <description>Three threads define 2026: space supply, relationship assets, and repurchase structure.</description>
+      <enclosure url="https://cdn.example.com/audio/en/ep01.mp3" type="audio/mpeg" length="40112009" />
+      <itunes:duration>00:40:05</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:author>Membership Spaces Content Team</itunes:author>
+    </item>
+    <item>
+      <title>EP02 Three Traps in Designing Member Benefits</title>
+      <link>https://podcast.example.com/en/ep02</link>
+      <guid isPermaLink="false">urn:uuid:7b41d0a2-5c7e-4f13-9a6d-2e8f1c3b7a02</guid>
+      <pubDate>Thu, 03 Dec 2026 09:30:00 +0000</pubDate>
+      <description>Stacking perks is not the same as perceived value. We review the three most common anti-patterns.</description>
+      <enclosure url="https://cdn.example.com/audio/en/ep02.mp3" type="audio/mpeg" length="33270041" />
+      <itunes:duration>00:33:27</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:author>Membership Spaces Content Team</itunes:author>
+    </item>
+    <item>
+      <title>EP03 Space Ops: The Second Ledger Beyond Revenue per Sqm</title>
+      <link>https://podcast.example.com/en/ep03</link>
+      <guid isPermaLink="false">urn:uuid:7b41d0a2-5c7e-4f13-9a6d-2e8f1c3b7a03</guid>
+      <pubDate>Thu, 26 Nov 2026 09:30:00 +0000</pubDate>
+      <description>What happens when relationship lifetime enters the P&amp;L of a physical space.</description>
+      <enclosure url="https://cdn.example.com/audio/en/ep03.mp3" type="audio/mpeg" length="37988012" />
+      <itunes:duration>00:37:58</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:author>Membership Spaces Content Team</itunes:author>
+    </item>
+    <item>
+      <title>EP04 Growth, Second Half: Retention vs Acquisition</title>
+      <link>https://podcast.example.com/en/ep04</link>
+      <guid isPermaLink="false">urn:uuid:7b41d0a2-5c7e-4f13-9a6d-2e8f1c3b7a04</guid>
+      <pubDate>Thu, 19 Nov 2026 09:30:00 +0000</pubDate>
+      <description>Where should the growth budget go? Two anonymised monthly curves tell the story.</description>
+      <enclosure url="https://cdn.example.com/audio/en/ep04.mp3" type="audio/mpeg" length="44333007" />
+      <itunes:duration>00:44:33</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:author>Membership Spaces Content Team</itunes:author>
+    </item>
+    <item>
+      <title>EP05 Offline Events: Twelve Details That Matter</title>
+      <link>https://podcast.example.com/en/ep05</link>
+      <guid isPermaLink="false">urn:uuid:7b41d0a2-5c7e-4f13-9a6d-2e8f1c3b7a05</guid>
+      <pubDate>Thu, 12 Nov 2026 09:30:00 +0000</pubDate>
+      <description>Check-in flow, seat density, exit rhythm: an execution checklist for belonging.</description>
+      <enclosure url="https://cdn.example.com/audio/en/ep05.mp3" type="audio/mpeg" length="29747019" />
+      <itunes:duration>00:29:47</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:author>Membership Spaces Content Team</itunes:author>
+    </item>
+    <item>
+      <title>EP06 Listener Mailbag: Perks, Pricing, and Public Space</title>
+      <link>https://podcast.example.com/en/ep06</link>
+      <guid isPermaLink="false">urn:uuid:7b41d0a2-5c7e-4f13-9a6d-2e8f1c3b7a06</guid>
+      <pubDate>Thu, 05 Nov 2026 09:30:00 +0000</pubDate>
+      <description>Answers to the five questions we got most often this season.</description>
+      <enclosure url="https://cdn.example.com/audio/en/ep06.mp3" type="audio/mpeg" length="26119003" />
+      <itunes:duration>00:26:11</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:author>Membership Spaces Content Team</itunes:author>
+    </item>
+  </channel>
+</rss>

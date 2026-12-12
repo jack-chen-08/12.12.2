@@ -1,0 +1,37 @@
+# 真实 HTTP 冒烟：uvicorn 起服务后 curl 请求（非 TestClient）
+# base=http://127.0.0.1:8722   2026-12-12T10:49:26Z
+
+$ curl -s -D - -o /dev/null http://127.0.0.1:8722/feed/zh.xml
+HTTP/1.1 200 OK
+date: Sat, 12 Dec 2026 10:49:25 GMT
+server: uvicorn
+etag: "6863d1e96486aa7a"
+cache-control: public, max-age=60
+content-length: 4533
+content-type: application/rss+xml; charset=utf-8
+
+
+ETAG="6863d1e96486aa7a"
+
+$ curl -s -D - -H 'If-None-Match: "6863d1e96486aa7a"' http://127.0.0.1:8722/feed/zh.xml
+HTTP/1.1 304 Not Modified
+date: Sat, 12 Dec 2026 10:49:25 GMT
+server: uvicorn
+etag: "6863d1e96486aa7a"
+cache-control: public, max-age=60
+
+304 response body bytes = 0
+
+$ curl -s -D - -H 'If-None-Match: "0000000000000000"' http://127.0.0.1:8722/feed/en.xml
+HTTP/1.1 200 OK
+date: Sat, 12 Dec 2026 10:49:25 GMT
+server: uvicorn
+etag: "d0700cc98c61afc0"
+cache-control: public, max-age=60
+content-length: 4476
+content-type: application/rss+xml; charset=utf-8
+
+200 response body bytes = 4476
+
+$ curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8722/feed/jp.xml
+status=404

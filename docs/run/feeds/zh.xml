@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>会员空间 · 中文声场 &amp; 权益观察</title>
+    <link>https://podcast.example.com/zh</link>
+    <description>聊会员空间的产品、权益与运营。每期 30-45 分钟，双周更。</description>
+    <language>zh-cn</language>
+    <copyright>(c) 2026 会员空间平台（虚构）</copyright>
+    <lastBuildDate>Sat, 12 Dec 2026 03:00:00 +0800</lastBuildDate>
+    <generator>2722-podcast-rss/1.0 (FastAPI)</generator>
+    <itunes:author>会员空间内容组</itunes:author>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:category text="Business">
+      <itunes:category text="Management" />
+    </itunes:category>
+    <itunes:image href="https://cdn.example.com/covers/zh-3000x3000.jpg" title="会员空间 · 中文声场" link="https://podcast.example.com/zh" />
+    <item>
+      <title>EP01 会员空间的 2026：从「流量场」到「关系场」</title>
+      <link>https://podcast.example.com/zh/ep01</link>
+      <guid isPermaLink="false">urn:uuid:3f2a7c1e-9b4d-4a86-8e21-0c5d7b9a1e01</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0800</pubDate>
+      <description>本期拆解 2026 年会员空间的三条主线：场地供给、关系资产、复购结构。</description>
+      <enclosure url="https://cdn.example.com/audio/zh/ep01.mp3" type="audio/mpeg" length="41234567" />
+      <itunes:duration>00:42:10</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:author>会员空间内容组</itunes:author>
+    </item>
+    <item>
+      <title>EP02 会员权益设计的三个坑</title>
+      <link>https://podcast.example.com/zh/ep02</link>
+      <guid isPermaLink="false">urn:uuid:3f2a7c1e-9b4d-4a86-8e21-0c5d7b9a1e02</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
+      <description>权益堆叠不等于价值感。我们复盘了 17 个会员项目里最常见的三种反模式。</description>
+      <enclosure url="https://cdn.example.com/audio/zh/ep02.mp3" type="audio/mpeg" length="36120448" />
+      <itunes:duration>00:35:48</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:author>会员空间内容组</itunes:author>
+    </item>
+    <item>
+      <title>Q&amp;A：&lt;会员权益&gt; 的「&amp;」到底该怎么念</title>
+      <link>https://podcast.example.com/zh/ep03</link>
+      <guid isPermaLink="false">urn:uuid:3f2a7c1e-9b4d-4a86-8e21-0c5d7b9a1e03</guid>
+      <pubDate>Fri, 27 Nov 2026 08:00:00 +0800</pubDate>
+      <description>听众提问合集：A &amp; B 双权益怎么组合？&lt;分级&gt; 会不会伤害老会员？5 &gt; 3 的错觉从哪里来？</description>
+      <enclosure url="https://cdn.example.com/audio/zh/ep03.mp3" type="audio/mpeg" length="28492011" />
+      <itunes:duration>00:28:05</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:author>会员空间内容组</itunes:author>
+    </item>
+    <item>
+      <title>EP04 空间运营：坪效之外的第二本账</title>
+      <link>https://podcast.example.com/zh/ep04</link>
+      <guid isPermaLink="false">urn:uuid:3f2a7c1e-9b4d-4a86-8e21-0c5d7b9a1e04</guid>
+      <pubDate>Fri, 20 Nov 2026 08:00:00 +0800</pubDate>
+      <description>把「关系存续时长」写进空间运营的损益表，会发生什么。</description>
+      <enclosure url="https://cdn.example.com/audio/zh/ep04.mp3" type="audio/mpeg" length="39877002" />
+      <itunes:duration>00:39:30</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:author>会员空间内容组</itunes:author>
+    </item>
+    <item>
+      <title>EP05 会员增长的下半场：留存 vs 拉新</title>
+      <link>https://podcast.example.com/zh/ep05</link>
+      <guid isPermaLink="false">urn:uuid:3f2a7c1e-9b4d-4a86-8e21-0c5d7b9a1e05</guid>
+      <pubDate>Fri, 13 Nov 2026 08:00:00 +0800</pubDate>
+      <description>增长团队的预算该往哪边倾斜？我们用两个真实（已脱敏）的月度曲线聊。</description>
+      <enclosure url="https://cdn.example.com/audio/zh/ep05.mp3" type="audio/mpeg" length="45120003" />
+      <itunes:duration>00:46:12</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:author>会员空间内容组</itunes:author>
+    </item>
+    <item>
+      <title>EP06 线下活动的 12 个细节</title>
+      <link>https://podcast.example.com/zh/ep06</link>
+      <guid isPermaLink="false">urn:uuid:3f2a7c1e-9b4d-4a86-8e21-0c5d7b9a1e06</guid>
+      <pubDate>Fri, 06 Nov 2026 08:00:00 +0800</pubDate>
+      <description>签到动线、座位密度、散场节奏——把会员活动做出「归属感」的执行清单。</description>
+      <enclosure url="https://cdn.example.com/audio/zh/ep06.mp3" type="audio/mpeg" length="31200045" />
+      <itunes:duration>00:31:20</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:author>会员空间内容组</itunes:author>
+    </item>
+  </channel>
+</rss>

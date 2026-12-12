@@ -1,0 +1,143 @@
+=== docs/run/feeds/zh.xml ===
+  [PASS] xml.well_formed               parsed, 5045 bytes
+  [PASS] rss.root_is_rss               root=<rss>
+  [PASS] rss.version_2_0               version=2.0
+  [PASS] rss.itunes_namespace          channel/itunes:author found=True
+  [PASS] channel.present               ok
+  [PASS] channel.title                 会员空间 · 中文声场 & 权益观察
+  [PASS] channel.link                  https://podcast.example.com/zh
+  [PASS] channel.description           聊会员空间的产品、权益与运营。每期 30-45 分钟，双周更。
+  [PASS] channel.language              zh-cn
+  [PASS] channel.lastBuildDate         Sat, 12 Dec 2026 03:00:00 +0800
+  [PASS] channel.link_is_url           https://podcast.example.com/zh
+  [PASS] channel.itunes_author         会员空间内容组
+  [PASS] channel.itunes_explicit       no
+  [PASS] channel.itunes_image          https://cdn.example.com/covers/zh-3000x3000.jpg
+  [PASS] channel.itunes_category       Business
+  [PASS] channel.lastBuildDate_rfc822  Sat, 12 Dec 2026 03:00:00 +0800
+  [PASS] items.present                 count=6
+  [PASS] item[0].title                 EP01 会员空间的 2026：从「流量场」到「关系场」
+  [PASS] item[0].guid                  urn:uuid:3f2a7c1e-9b4d-4a86-8e21-0c5d7b9a1e01
+  [PASS] item[0].pubDate               Fri, 11 Dec 2026 08:00:00 +0800
+  [PASS] item[0].description           本期拆解 2026 年会员空间的三条主线：场地供给、关系资产、复购结构。
+  [PASS] item[0].enclosure_url         https://cdn.example.com/audio/zh/ep01.mp3
+  [PASS] item[0].enclosure_type        audio/mpeg
+  [PASS] item[0].enclosure_length      41234567
+  [PASS] item[0].itunes_duration       00:42:10
+  [PASS] item[1].title                 EP02 会员权益设计的三个坑
+  [PASS] item[1].guid                  urn:uuid:3f2a7c1e-9b4d-4a86-8e21-0c5d7b9a1e02
+  [PASS] item[1].pubDate               Fri, 04 Dec 2026 08:00:00 +0800
+  [PASS] item[1].description           权益堆叠不等于价值感。我们复盘了 17 个会员项目里最常见的三种反模式。
+  [PASS] item[1].enclosure_url         https://cdn.example.com/audio/zh/ep02.mp3
+  [PASS] item[1].enclosure_type        audio/mpeg
+  [PASS] item[1].enclosure_length      36120448
+  [PASS] item[1].itunes_duration       00:35:48
+  [PASS] item[2].title                 Q&A：<会员权益> 的「&」到底该怎么念
+  [PASS] item[2].guid                  urn:uuid:3f2a7c1e-9b4d-4a86-8e21-0c5d7b9a1e03
+  [PASS] item[2].pubDate               Fri, 27 Nov 2026 08:00:00 +0800
+  [PASS] item[2].description           听众提问合集：A & B 双权益怎么组合？<分级> 会不会伤害老会员？5 > 3 的错觉从哪里来？
+  [PASS] item[2].enclosure_url         https://cdn.example.com/audio/zh/ep03.mp3
+  [PASS] item[2].enclosure_type        audio/mpeg
+  [PASS] item[2].enclosure_length      28492011
+  [PASS] item[2].itunes_duration       00:28:05
+  [PASS] item[3].title                 EP04 空间运营：坪效之外的第二本账
+  [PASS] item[3].guid                  urn:uuid:3f2a7c1e-9b4d-4a86-8e21-0c5d7b9a1e04
+  [PASS] item[3].pubDate               Fri, 20 Nov 2026 08:00:00 +0800
+  [PASS] item[3].description           把「关系存续时长」写进空间运营的损益表，会发生什么。
+  [PASS] item[3].enclosure_url         https://cdn.example.com/audio/zh/ep04.mp3
+  [PASS] item[3].enclosure_type        audio/mpeg
+  [PASS] item[3].enclosure_length      39877002
+  [PASS] item[3].itunes_duration       00:39:30
+  [PASS] item[4].title                 EP05 会员增长的下半场：留存 vs 拉新
+  [PASS] item[4].guid                  urn:uuid:3f2a7c1e-9b4d-4a86-8e21-0c5d7b9a1e05
+  [PASS] item[4].pubDate               Fri, 13 Nov 2026 08:00:00 +0800
+  [PASS] item[4].description           增长团队的预算该往哪边倾斜？我们用两个真实（已脱敏）的月度曲线聊。
+  [PASS] item[4].enclosure_url         https://cdn.example.com/audio/zh/ep05.mp3
+  [PASS] item[4].enclosure_type        audio/mpeg
+  [PASS] item[4].enclosure_length      45120003
+  [PASS] item[4].itunes_duration       00:46:12
+  [PASS] item[5].title                 EP06 线下活动的 12 个细节
+  [PASS] item[5].guid                  urn:uuid:3f2a7c1e-9b4d-4a86-8e21-0c5d7b9a1e06
+  [PASS] item[5].pubDate               Fri, 06 Nov 2026 08:00:00 +0800
+  [PASS] item[5].description           签到动线、座位密度、散场节奏——把会员活动做出「归属感」的执行清单。
+  [PASS] item[5].enclosure_url         https://cdn.example.com/audio/zh/ep06.mp3
+  [PASS] item[5].enclosure_type        audio/mpeg
+  [PASS] item[5].enclosure_length      31200045
+  [PASS] item[5].itunes_duration       00:31:20
+  [PASS] items.guid_unique             6 guids / 6 unique
+  -- 66 checks: 66 passed, 0 failed
+
+=== docs/run/feeds/en.xml ===
+  [PASS] xml.well_formed               parsed, 4988 bytes
+  [PASS] rss.root_is_rss               root=<rss>
+  [PASS] rss.version_2_0               version=2.0
+  [PASS] rss.itunes_namespace          channel/itunes:author found=True
+  [PASS] channel.present               ok
+  [PASS] channel.title                 Membership Spaces · English Feed
+  [PASS] channel.link                  https://podcast.example.com/en
+  [PASS] channel.description           A biweekly show on membership spaces, perks and operati…
+  [PASS] channel.language              en-us
+  [PASS] channel.lastBuildDate         Sat, 12 Dec 2026 02:00:00 +0000
+  [PASS] channel.link_is_url           https://podcast.example.com/en
+  [PASS] channel.itunes_author         Membership Spaces Content Team
+  [PASS] channel.itunes_explicit       no
+  [PASS] channel.itunes_image          https://cdn.example.com/covers/en-3000x3000.jpg
+  [PASS] channel.itunes_category       Business
+  [PASS] channel.lastBuildDate_rfc822  Sat, 12 Dec 2026 02:00:00 +0000
+  [PASS] items.present                 count=6
+  [PASS] item[0].title                 EP01 Membership Spaces in 2026: From Traffic to Relatio…
+  [PASS] item[0].guid                  urn:uuid:7b41d0a2-5c7e-4f13-9a6d-2e8f1c3b7a01
+  [PASS] item[0].pubDate               Thu, 10 Dec 2026 09:30:00 +0000
+  [PASS] item[0].description           Three threads define 2026: space supply, relationship a…
+  [PASS] item[0].enclosure_url         https://cdn.example.com/audio/en/ep01.mp3
+  [PASS] item[0].enclosure_type        audio/mpeg
+  [PASS] item[0].enclosure_length      40112009
+  [PASS] item[0].itunes_duration       00:40:05
+  [PASS] item[1].title                 EP02 Three Traps in Designing Member Benefits
+  [PASS] item[1].guid                  urn:uuid:7b41d0a2-5c7e-4f13-9a6d-2e8f1c3b7a02
+  [PASS] item[1].pubDate               Thu, 03 Dec 2026 09:30:00 +0000
+  [PASS] item[1].description           Stacking perks is not the same as perceived value. We r…
+  [PASS] item[1].enclosure_url         https://cdn.example.com/audio/en/ep02.mp3
+  [PASS] item[1].enclosure_type        audio/mpeg
+  [PASS] item[1].enclosure_length      33270041
+  [PASS] item[1].itunes_duration       00:33:27
+  [PASS] item[2].title                 EP03 Space Ops: The Second Ledger Beyond Revenue per Sqm
+  [PASS] item[2].guid                  urn:uuid:7b41d0a2-5c7e-4f13-9a6d-2e8f1c3b7a03
+  [PASS] item[2].pubDate               Thu, 26 Nov 2026 09:30:00 +0000
+  [PASS] item[2].description           What happens when relationship lifetime enters the P&L …
+  [PASS] item[2].enclosure_url         https://cdn.example.com/audio/en/ep03.mp3
+  [PASS] item[2].enclosure_type        audio/mpeg
+  [PASS] item[2].enclosure_length      37988012
+  [PASS] item[2].itunes_duration       00:37:58
+  [PASS] item[3].title                 EP04 Growth, Second Half: Retention vs Acquisition
+  [PASS] item[3].guid                  urn:uuid:7b41d0a2-5c7e-4f13-9a6d-2e8f1c3b7a04
+  [PASS] item[3].pubDate               Thu, 19 Nov 2026 09:30:00 +0000
+  [PASS] item[3].description           Where should the growth budget go? Two anonymised month…
+  [PASS] item[3].enclosure_url         https://cdn.example.com/audio/en/ep04.mp3
+  [PASS] item[3].enclosure_type        audio/mpeg
+  [PASS] item[3].enclosure_length      44333007
+  [PASS] item[3].itunes_duration       00:44:33
+  [PASS] item[4].title                 EP05 Offline Events: Twelve Details That Matter
+  [PASS] item[4].guid                  urn:uuid:7b41d0a2-5c7e-4f13-9a6d-2e8f1c3b7a05
+  [PASS] item[4].pubDate               Thu, 12 Nov 2026 09:30:00 +0000
+  [PASS] item[4].description           Check-in flow, seat density, exit rhythm: an execution …
+  [PASS] item[4].enclosure_url         https://cdn.example.com/audio/en/ep05.mp3
+  [PASS] item[4].enclosure_type        audio/mpeg
+  [PASS] item[4].enclosure_length      29747019
+  [PASS] item[4].itunes_duration       00:29:47
+  [PASS] item[5].title                 EP06 Listener Mailbag: Perks, Pricing, and Public Space
+  [PASS] item[5].guid                  urn:uuid:7b41d0a2-5c7e-4f13-9a6d-2e8f1c3b7a06
+  [PASS] item[5].pubDate               Thu, 05 Nov 2026 09:30:00 +0000
+  [PASS] item[5].description           Answers to the five questions we got most often this se…
+  [PASS] item[5].enclosure_url         https://cdn.example.com/audio/en/ep06.mp3
+  [PASS] item[5].enclosure_type        audio/mpeg
+  [PASS] item[5].enclosure_length      26119003
+  [PASS] item[5].itunes_duration       00:26:11
+  [PASS] items.guid_unique             6 guids / 6 unique
+  -- 66 checks: 66 passed, 0 failed
+
+----------------------------------------------------------------
+docs/run/feeds/zh.xml: 66 checks, 66 passed, 0 failed -> PASS
+docs/run/feeds/en.xml: 66 checks, 66 passed, 0 failed -> PASS
+TOTAL: 2 feed(s), 132 checks, 132 passed, 0 failed
+RESULT: ALL PASSED (exit 0)

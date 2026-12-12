@@ -1,0 +1,44 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.13, pytest-9.2.0, pluggy-1.7.0 -- /home/ubuntuuser/work/2722-podcast-rss/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/ubuntuuser/work/2722-podcast-rss
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.16.0
+collecting ... collected 27 items
+
+tests/test_ac2_takedown.py::test_zh_feed_has_six_items_before_takedown PASSED [  3%]
+tests/test_ac2_takedown.py::test_takedown_removes_item_and_changes_etag PASSED [  7%]
+tests/test_ac2_takedown.py::test_takedown_is_per_feed PASSED             [ 11%]
+tests/test_ac2_takedown.py::test_takedown_unknown_guid_is_noop PASSED    [ 14%]
+tests/test_ac2_takedown.py::test_takedown_after_304_flow_returns_fresh_body PASSED [ 18%]
+tests/test_ac3_conditional_get.py::test_etag_is_sha256_prefix_of_body PASSED [ 22%]
+tests/test_ac3_conditional_get.py::test_304_when_etag_matches PASSED     [ 25%]
+tests/test_ac3_conditional_get.py::test_304_accepts_weak_and_unquoted_etag PASSED [ 29%]
+tests/test_ac3_conditional_get.py::test_200_when_etag_differs PASSED     [ 33%]
+tests/test_ac3_conditional_get.py::test_304_flips_to_200_after_content_change PASSED [ 37%]
+tests/test_ac3_conditional_get.py::test_etag_stable_across_requests PASSED [ 40%]
+tests/test_ac3_conditional_get.py::test_unknown_feed_returns_404 PASSED  [ 44%]
+tests/test_ac4_xml_escaping.py::test_feed_parses_with_stdlib_parser PASSED [ 48%]
+tests/test_ac4_xml_escaping.py::test_special_chars_roundtrip_exactly PASSED [ 51%]
+tests/test_ac4_xml_escaping.py::test_raw_body_contains_escaped_entities PASSED [ 55%]
+tests/test_ac4_xml_escaping.py::test_channel_title_with_ampersand_parses PASSED [ 59%]
+tests/test_ac4_xml_escaping.py::test_en_feed_also_parses PASSED          [ 62%]
+tests/test_ac4_xml_escaping.py::test_validator_accepts_feed_with_special_chars PASSED [ 66%]
+tests/test_validate_feed.py::test_both_feeds_pass_all_checks PASSED      [ 70%]
+tests/test_validate_feed.py::test_cli_exit_code_zero_on_good_feeds PASSED [ 74%]
+tests/test_validate_feed.py::test_cli_exit_code_one_on_bad_feed PASSED   [ 77%]
+tests/test_validate_feed.py::test_bad_feed_fails_the_expected_checks PASSED [ 81%]
+tests/test_validate_feed.py::test_unparsable_feed_fails_only_on_well_formed PASSED [ 85%]
+tests/test_validate_feed.py::test_missing_file_is_a_failure PASSED       [ 88%]
+tests/test_validate_feed.py::test_cli_without_args_exits_one PASSED      [ 92%]
+tests/test_validate_feed.py::test_rfc822_check_rejects_non_rfc822 PASSED [ 96%]
+tests/test_validate_feed.py::test_report_dataclass_counts PASSED         [100%]
+
+=============================== warnings summary ===============================
+.venv/lib/python3.12/site-packages/fastapi/testclient.py:1
+  /home/ubuntuuser/work/2722-podcast-rss/.venv/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 27 passed, 1 warning in 0.53s =========================

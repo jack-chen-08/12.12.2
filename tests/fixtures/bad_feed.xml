@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 故意的坏样例 A：XML 本身合法，但内容违反 RSS/iTunes 约定。
+     用于证明 validate_feed.py 会逐项报 FAIL，而不是「全绿」。
+     已知问题：
+       1. channel 缺 <description>、缺 <lastBuildDate>、缺 itunes:image
+       2. 两期 item 的 guid 重复
+       3. item[0].pubDate 不是 RFC822（"2026-12-11 08:00"）
+       4. item[0].enclosure 缺 length 属性
+       5. item[1].itunes:duration 格式非法（"42 分 10 秒"）
+       6. item[1].description 为空
+-->
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Broken Feed &amp; Friends</title>
+    <link>https://broken.example.com</link>
+    <language>zh-cn</language>
+    <itunes:author>Nobody</itunes:author>
+    <itunes:explicit>maybe</itunes:explicit>
+    <item>
+      <title>坏样例第 1 期</title>
+      <guid isPermaLink="false">urn:uuid:dup-0000-0000-0000-000000000001</guid>
+      <pubDate>2026-12-11 08:00</pubDate>
+      <description>日期格式错误 + enclosure 缺 length</description>
+      <enclosure url="https://cdn.example.com/audio/bad/ep01.mp3" type="audio/mpeg"/>
+      <itunes:duration>00:30:00</itunes:duration>
+    </item>
+    <item>
+      <title>坏样例第 2 期</title>
+      <guid isPermaLink="false">urn:uuid:dup-0000-0000-0000-000000000001</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
+      <description></description>
+      <enclosure url="https://cdn.example.com/audio/bad/ep02.mp3" type="audio/mpeg" length="1000"/>
+      <itunes:duration>42 分 10 秒</itunes:duration>
+    </item>
+  </channel>
+</rss>

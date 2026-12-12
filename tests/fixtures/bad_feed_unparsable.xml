@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 故意的坏样例 B：标题里的 & 没有转义 -> 标准 XML 解析器直接报错。
+     这正是 AC4 要防的回归：模板拼接字符串就会产出这种文件。 -->
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Unparsable & Feed</title>
+    <link>https://broken.example.com</link>
+    <description>标题里有裸 &amp; 之外的裸 &</description>
+    <language>zh-cn</language>
+    <lastBuildDate>Sat, 12 Dec 2026 03:00:00 +0800</lastBuildDate>
+    <itunes:author>Nobody</itunes:author>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:image href="https://cdn.example.com/covers/bad.jpg"/>
+  </channel>
+</rss>
